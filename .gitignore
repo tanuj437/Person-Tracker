@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Model and media assets
+*.pt
+*.weights
+video/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Logs
+*.log
