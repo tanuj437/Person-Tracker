@@ -23,7 +23,7 @@ Notes on latency:
       and interpolates positions with per-box correlation trackers
       (KCF: ~2-3ms/box, fast but drifts on fast motion; CSRT: more
       accurate, ~15-20ms/box). Use this only if the detector itself is
-      your bottleneck (e.g. CPU-only deployment).
+      your bottleneck (e.g. CPU-only deployment)
 """
 
 import argparse
